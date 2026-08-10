@@ -1,5 +1,19 @@
 [
   {
+    "id": 6,
+    "titre": "Cours Religieux - ACEM Fès",
+    "date": "2026-08-10",
+    "dateFormatee": "10 Août 2026",
+    "categorie": "Religion",
+    "badgeColor": "#10b981",
+    "description": "La Commission Islamique de la Section Régionale de l'ACEM Fès a le plaisir d'annoncer l'organisation de cours religieux (Tafsir, Tajwid, Hifdh, Dars...) destinés aux étudiants désireux d'approfondir leurs connaissances. Contact : +212 690-773868.",
+    "pdfFiles": [],
+    "imageFiles": [
+      "coursreligieux.jpeg"
+    ],
+    "important": true
+  },
+  {
     "id": 1,
     "titre": "Organisation de la Sortie Estivale",
     "date": "2026-07-21",
@@ -39,7 +53,7 @@
     "imageFiles": [
       "Conférence2026.jpeg"
     ],
-    "important": true
+    "important": false
   },
   {
     "id": 4,
