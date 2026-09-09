@@ -1,5 +1,61 @@
 [
   {
+    "id": 10,
+    "titre": "Barbecue de fin de vacances",
+    "date": "2026-09-01",
+    "dateFormatee": "01 Septembre 2026",
+    "categorie": "Événement",
+    "badgeColor": "#c8902e",
+    "description": "L'Association des Comoriens Étudiant au Maroc (Section Régionale de Fès) a le plaisir de vous convier au grand Djocho 2026 le samedi 05 septembre 2026 à partir de 15h00 à Hay Riyad (Barrage El Gaada). Venez nombreux partager ce moment chaleureux et convivial.",
+    "pdfFiles": [],
+    "imageFiles": [
+      "djocho2026.jpeg"
+    ],
+    "important": true
+  },
+  {
+    "id": 9,
+    "titre": "Match en l'honneur de Moussa Vital",
+    "date": "2026-08-24",
+    "dateFormatee": "24 Août 2026",
+    "categorie": "Sport",
+    "badgeColor": "#0284c7",
+    "description": "L'ACEM Fès organise un match spécial en l'honneur de notre frère Moussa Vital le samedi 29 août 2026 à 08h00 au Complexe sportif El Batha. Un match, une passion, une famille !",
+    "pdfFiles": [],
+    "imageFiles": [
+      "depart_vital.jpeg"
+    ],
+    "important": false
+  },
+  {
+    "id": 8,
+    "titre": "Maoulid Nabawi & Madjlissi 2026",
+    "date": "2026-08-28",
+    "dateFormatee": "28 Août 2026",
+    "categorie": "Religion",
+    "badgeColor": "#10b981",
+    "description": "L'Association des Comoriens Étudiant au Maroc (Section Régionale de Fès) vous convie à la célébration du Maoulid Nabawi et Madjlissi, le samedi 12 septembre 2026 à partir de 13h00 à la Maison des jeunes Al Mariniyen - ERAK. Célébrons la naissance du prophète dans l'amour, la paix et la fraternité.",
+    "pdfFiles": [],
+    "imageFiles": [
+      "Maoulid2026.jpeg"
+    ],
+    "important": true
+  },
+  {
+    "id": 7,
+    "titre": "Grand Tahatima - En mémoire de notre frère Abdoulhalim",
+    "date": "2026-08-19",
+    "dateFormatee": "19 Août 2026",
+    "categorie": "Condoléances",
+    "badgeColor": "#1f2937",
+    "description": "À l'initiative de ses proches et amis, en collaboration avec l'ACEM-Fès, un Grand Tahatima sera organisé en mémoire de notre défunt frère Abdoulhalim Ali Ahmada le dimanche 23 août 2026 à Montfleuri Wahran chez Fadel après Soilat Asr. Nous invitons toute la communauté à prendre part à ce moment de recueillement, de prière et d'invocations.",
+    "pdfFiles": [],
+    "imageFiles": [
+      "tahtima_abdoulhalim2026.jpeg"
+    ],
+    "important": false
+  },
+  {
     "id": 6,
     "titre": "Cours Religieux - ACEM Fès",
     "date": "2026-08-10",
@@ -12,6 +68,20 @@
       "coursreligieux.jpeg"
     ],
     "important": true
+  },
+  {
+    "id": 3,
+    "titre": "Point de presse - ACEM Fès 2026",
+    "date": "2026-08-06",
+    "dateFormatee": "06 Août 2026",
+    "categorie": "Conférence",
+    "badgeColor": "#7c3aed",
+    "description": "Le Bureau Régional de l'ACEM Fès a le plaisir de vous convier à sa Conférence consacré au bilan du 1er semestrielle 2026.",
+    "pdfFiles": [],
+    "imageFiles": [
+      "Conférence2026.jpeg"
+    ],
+    "important": false
   },
   {
     "id": 1,
@@ -29,7 +99,7 @@
   },
   {
     "id": 2,
-    "titre": "Félicitations et Soutenances des Étudiants Comoriens à Fès",
+    "titre": "Félicitations et Soutenances",
     "date": "2026-07-20",
     "dateFormatee": "20 Juillet 2026",
     "categorie": "Étude",
@@ -38,20 +108,6 @@
     "pdfFiles": [],
     "imageFiles": [
       "soutenance.jpeg"
-    ],
-    "important": false
-  },
-  {
-    "id": 3,
-    "titre": "Point de presse - ACEM Fès 2026",
-    "date": "2026-08-06",
-    "dateFormatee": "06 Août 2026",
-    "categorie": "Conférence",
-    "badgeColor": "#7c3aed",
-    "description": "Le Bureau Régional de l'ACEM Fès a le plaisir de vous convier à sa Conférence consacré au bilan du 1er semestrielle 2026.",
-    "pdfFiles": [],
-    "imageFiles": [
-      "Conférence2026.jpeg"
     ],
     "important": false
   },
