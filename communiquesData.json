@@ -1,4 +1,17 @@
 [
+   
+   {
+    "id": 12,
+    "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
+    "date": "2026-12-17",
+    "dateFormatee": "17 Décembre 2026",
+    "categorie": "Élections",
+    "badgeColor": "#c8902e",
+    "description": "Ensemble, unissons nos forces pour promouvoir la réussite, relever les défis et contribuer au développement de l’ACEM Fès",
+    "pdfFiles": [],
+    "imageFiles": ["candidat_anas.jpeg"],
+    "important": true
+  },
   {
     "id": 11,
     "titre": "ASSEMBLÉE GÉNÉRALE ORDINAIRE",
