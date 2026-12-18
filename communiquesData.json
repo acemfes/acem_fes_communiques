@@ -8,9 +8,7 @@
     "badgeColor": "#c8902e",
     "description": " ",
     "pdfFiles": [],
-    "imageFiles": [
-      "https://raw.githubusercontent.com/acemfes/acem_fes_communiques/main/images/candidat_anas.jpeg"
-    ],
+    "imageFiles": ["https://raw.githubusercontent.com/acemfes/acem_fes_communiques/main/images/candidat_anas.jpeg"],
     "important": true
   },
   {
