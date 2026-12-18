@@ -1,15 +1,15 @@
 [
   {
     "id": 11,
-    "titre": "Grande Excursion : Chefchaouen & Tétouan",
-    "date": "2026-07-14",
-    "dateFormatee": "14 Juillet 2026",
-    "categorie": "Événement",
+    "titre": "Élection du Bureau Régional de Fès ",
+    "date": "2026-12-17",
+    "dateFormatee": "17 Décembre 2026",
+    "categorie": "Élection",
     "badgeColor": "#c8902e",
-    "description": "L'ACEM Fès organise une grande excursion à la découverte de Chefchaouen et Tétouan le samedi 01 Août 2026. Tarif: 150 DH / Personne. Départ à 06h00 depuis Kim Pool (Bim Montfleuri). Les places sont limitées !",
+    "description": " ",
     "pdfFiles": [],
     "imageFiles": [
-      "Excursion2026.jpeg"
+      "https://github.com/acemfes/acem_fes_communiques/blob/main/images/candidat_anas.jpeg"
     ],
     "important": true
   },
