@@ -8,7 +8,7 @@
     "badgeColor": "#c8902e",
     "description": " ",
     "pdfFiles": [],
-    "imageFiles": ["https://raw.githubusercontent.com/acemfes/acem_fes_communiques/main/images/candidat_anas.jpeg"],
+    "imageFiles": ["candidat_anas.jpeg"],
     "important": true
   },
   {
@@ -23,7 +23,7 @@
     "imageFiles": [
       "djocho2026.jpeg"
     ],
-    "important": true
+    "important": false
   },
   {
     "id": 9,
@@ -51,7 +51,7 @@
     "imageFiles": [
       "Maoulid2026.jpeg"
     ],
-    "important": true
+    "important": false
   },
   {
     "id": 7,
@@ -79,7 +79,7 @@
     "imageFiles": [
       "coursreligieux.jpeg"
     ],
-    "important": true
+    "important": false
   },
   {
     "id": 3,
