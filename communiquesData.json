@@ -1,5 +1,112 @@
 [
-   
+      {
+    "id": 21,
+    "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
+    "date": "2026-12-17",
+    "dateFormatee": "17 Décembre 2026",
+    "categorie": "Élections",
+    "badgeColor": "#c8902e",
+    "description": "Une jeunesse engagée, une communauté unie",
+    "pdfFiles": [],
+    "imageFiles": ["candidat_soidiki.jpeg"],
+    "important": true
+  },
+      {
+    "id": 20,
+    "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
+    "date": "2026-12-17",
+    "dateFormatee": "17 Décembre 2026",
+    "categorie": "Élections",
+    "badgeColor": "#c8902e",
+    "description": "Une jeunesse engagée, une communauté unie",
+    "pdfFiles": [],
+    "imageFiles": ["candidat_roukia.jpeg"],
+    "important": true
+  },
+     {
+    "id": 19,
+    "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
+    "date": "2026-12-17",
+    "dateFormatee": "17 Décembre 2026",
+    "categorie": "Élections",
+    "badgeColor": "#c8902e",
+    "description": "Une jeunesse engagée, une communauté unie",
+    "pdfFiles": [],
+    "imageFiles": ["candidat_zainou.jpeg"],
+    "important": true
+  },
+   {
+    "id": 18,
+    "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
+    "date": "2026-12-17",
+    "dateFormatee": "17 Décembre 2026",
+    "categorie": "Élections",
+    "badgeColor": "#c8902e",
+    "description": "Ensemble, unissons nos forces pour promouvoir la réussite, relever les défis et contribuer au développement de l’ACEM Fès",
+    "pdfFiles": [],
+    "imageFiles": ["candidat_leticia.jpeg"],
+    "important": true
+  },
+    {
+    "id": 17,
+    "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
+    "date": "2026-12-17",
+    "dateFormatee": "17 Décembre 2026",
+    "categorie": "Élections",
+    "badgeColor": "#c8902e",
+    "description": "Une jeunesse engagée, une communauté unie",
+    "pdfFiles": [],
+    "imageFiles": ["candidat_youmna.jpeg"],
+    "important": true
+  },
+     {
+    "id": 16,
+    "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
+    "date": "2026-12-17",
+    "dateFormatee": "17 Décembre 2026",
+    "categorie": "Élections",
+    "badgeColor": "#c8902e",
+    "description": "Ensemble, unissons nos forces pour promouvoir la réussite, relever les défis et contribuer au développement de l’ACEM Fès",
+    "pdfFiles": [],
+    "imageFiles": ["candidat_faouzati.jpeg"],
+    "important": true
+  },
+    {
+    "id": 15,
+    "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
+    "date": "2026-12-17",
+    "dateFormatee": "17 Décembre 2026",
+    "categorie": "Élections",
+    "badgeColor": "#c8902e",
+    "description": "Une jeunesse engagée, une communauté unie",
+    "pdfFiles": [],
+    "imageFiles": ["candidat_nawad.jpeg"],
+    "important": true
+  },
+   {
+    "id": 14,
+    "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
+    "date": "2026-12-17",
+    "dateFormatee": "17 Décembre 2026",
+    "categorie": "Élections",
+    "badgeColor": "#c8902e",
+    "description": "Ensemble, unissons nos forces pour promouvoir la réussite, relever les défis et contribuer au développement de l’ACEM Fès",
+    "pdfFiles": [],
+    "imageFiles": ["candidat_sayfillah.jpeg"],
+    "important": true
+  },
+   {
+    "id": 13,
+    "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
+    "date": "2026-12-17",
+    "dateFormatee": "17 Décembre 2026",
+    "categorie": "Élections",
+    "badgeColor": "#c8902e",
+    "description": "Une jeunesse engagée, une communauté unie",
+    "pdfFiles": [],
+    "imageFiles": ["candidat_zayyad.jpeg"],
+    "important": true
+  },
    {
     "id": 12,
     "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
