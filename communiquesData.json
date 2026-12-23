@@ -1,4 +1,16 @@
 [
+        {
+    "id": 22,
+    "titre": "RECENSEMENT | NOUVEAUX ÉTUDIANTS COMORIENS À FÈS",
+    "date": "2026-12-23",
+    "dateFormatee": "23 Décembre 2026",
+    "categorie": "Vie estudiantine",
+    "badgeColor": "#c8902e",
+    "description": "Le Bureau de l'ACEM Fès lance un recensement destiné à tous les nouveaux étudiants comoriens déjà installés à Fès, boursiers et non-boursiers.",
+    "pdfFiles": [],
+    "imageFiles": ["new_students2027.png"],
+    "important": true
+  },
       {
     "id": 21,
     "titre": "ÉLECTIONS ACEM FÈS | CANDIDAT 2026-2027",
@@ -9,7 +21,7 @@
     "description": "Une jeunesse engagée, une communauté unie",
     "pdfFiles": [],
     "imageFiles": ["candidat_soidiki.jpeg"],
-    "important": true
+    "important": false
   },
       {
     "id": 20,
@@ -21,7 +33,7 @@
     "description": "Une jeunesse engagée, une communauté unie",
     "pdfFiles": [],
     "imageFiles": ["candidat_roukia.jpeg"],
-    "important": true
+    "important": false
   },
      {
     "id": 19,
@@ -33,7 +45,7 @@
     "description": "Une jeunesse engagée, une communauté unie",
     "pdfFiles": [],
     "imageFiles": ["candidat_zainou.jpeg"],
-    "important": true
+    "important": false
   },
    {
     "id": 18,
@@ -45,7 +57,7 @@
     "description": "Ensemble, unissons nos forces pour promouvoir la réussite, relever les défis et contribuer au développement de l’ACEM Fès",
     "pdfFiles": [],
     "imageFiles": ["candidat_leticia.jpeg"],
-    "important": true
+    "important": false
   },
     {
     "id": 17,
@@ -57,7 +69,7 @@
     "description": "Une jeunesse engagée, une communauté unie",
     "pdfFiles": [],
     "imageFiles": ["candidat_youmna.jpeg"],
-    "important": true
+    "important": false
   },
      {
     "id": 16,
@@ -69,7 +81,7 @@
     "description": "Ensemble, unissons nos forces pour promouvoir la réussite, relever les défis et contribuer au développement de l’ACEM Fès",
     "pdfFiles": [],
     "imageFiles": ["candidat_faouzati.jpeg"],
-    "important": true
+    "important": false
   },
     {
     "id": 15,
@@ -81,7 +93,7 @@
     "description": "Une jeunesse engagée, une communauté unie",
     "pdfFiles": [],
     "imageFiles": ["candidat_nawad.jpeg"],
-    "important": true
+    "important": false
   },
    {
     "id": 14,
@@ -93,7 +105,7 @@
     "description": "Ensemble, unissons nos forces pour promouvoir la réussite, relever les défis et contribuer au développement de l’ACEM Fès",
     "pdfFiles": [],
     "imageFiles": ["candidat_sayfillah.jpeg"],
-    "important": true
+    "important": false
   },
    {
     "id": 13,
@@ -105,7 +117,7 @@
     "description": "Une jeunesse engagée, une communauté unie",
     "pdfFiles": [],
     "imageFiles": ["candidat_zayyad.jpeg"],
-    "important": true
+    "important": false
   },
    {
     "id": 12,
@@ -117,7 +129,7 @@
     "description": "Ensemble, unissons nos forces pour promouvoir la réussite, relever les défis et contribuer au développement de l’ACEM Fès",
     "pdfFiles": [],
     "imageFiles": ["candidat_anas.jpeg"],
-    "important": true
+    "important": false
   },
   {
     "id": 11,
@@ -129,7 +141,7 @@
     "description": "La Section Régionale de Fès de l’Association des Comoriens Étudiant au Maroc convie la communauté comorienne de Fès et ses partenaires à l’Assemblée Générale Ordinaire prévue ce dimanche 20 décembre 2026 à 13h00, à l’école Sup Management (salle 115).",
     "pdfFiles": [],
     "imageFiles": ["AG_2026_2027.jpeg"],
-    "important": true
+    "important": false
   },
   {
     "id": 10,
