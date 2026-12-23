@@ -1,5 +1,17 @@
 [
         {
+    "id": 23,
+    "titre": "Retrait des attestations de bourse – Liste des étudiants adhérents concernés",
+    "date": "2026-12-23",
+    "dateFormatee": "23 Décembre 2026",
+    "categorie": "Vie estudiantine",
+    "badgeColor": "#c8902e",
+    "description": "Les attestations de bourse sont disponibles pour les étudiants adhérents ayant versé leur cotisation. Consultez la liste des étudiants concernés et rapprochez-vous du Chargé des affaires estudiantines et socioculturelles pour procéder à leur retrait.",
+    "pdfFiles": [],
+    "imageFiles": ["liste1_attestation.pngn"],
+    "important": true
+  },
+        {
     "id": 22,
     "titre": "RECENSEMENT | NOUVEAUX ÉTUDIANTS COMORIENS À FÈS",
     "date": "2026-12-23",
