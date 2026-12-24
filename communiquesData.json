@@ -1,4 +1,16 @@
 [
+           {
+    "id": 23,
+    "titre": "Prochaine rencontre du club de lecture",
+    "date": "2026-12-24",
+    "dateFormatee": "24 Décembre 2026",
+    "categorie": "Club de lecture",
+    "badgeColor": "#c8902e",
+    "description": "Le Club de Lecture de l’ACEM – Section Régionale de Fès lance sa saison 2026-2027 et invite l’ensemble des étudiant(e)s à prendre part à sa prochaine rencontre.",
+    "pdfFiles": [],
+    "imageFiles": [""],
+    "important": true
+  },
         {
     "id": 24,
     "titre": "Retrait des attestations de bourse – Liste des étudiants concernés",
