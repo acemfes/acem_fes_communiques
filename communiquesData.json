@@ -1,4 +1,16 @@
 [
+         {
+    "id": 25,
+    "titre": "Retrait des attestations de bourse – Liste 2 des étudiants concernés",
+    "date": "2026-12-25",
+    "dateFormatee": "25 Décembre 2026",
+    "categorie": "Vie estudiantine",
+    "badgeColor": "#c8902e",
+    "description": "Les attestations de bourse sont disponibles pour les étudiants adhérents ayant versé leur cotisation. Consultez la liste des étudiants concernés et rapprochez-vous du Chargé des affaires estudiantines et socioculturelles pour procéder à leur retrait.",
+    "pdfFiles": [],
+    "imageFiles": ["liste2_attestation.png"],
+    "important": true
+  },
            {
     "id": 23,
     "titre": "Prochaine rencontre du club de lecture",
@@ -13,7 +25,7 @@
   },
         {
     "id": 24,
-    "titre": "Retrait des attestations de bourse – Liste des étudiants concernés",
+    "titre": "Retrait des attestations de bourse – Liste 1 des étudiants concernés",
     "date": "2026-12-23",
     "dateFormatee": "23 Décembre 2026",
     "categorie": "Vie estudiantine",
